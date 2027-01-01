@@ -2,7 +2,7 @@
 
 Watch your own videos and live channels from your home server or personal cloud on your TV. One app for **Fire TV**, **Google TV** and **Android TV**.
 
-**[Download the newest version](https://github.com/RSoniCz/onestream/releases/latest/download/onestream.apk)**
+**Downloader code: 3791194** | **[Download the newest version](https://github.com/RSoniCz/onestream/releases/latest/download/onestream.apk)**
 
 OneStream comes without channels or videos. Use it with content you have the right to watch.
 
@@ -19,11 +19,13 @@ OneStream comes without channels or videos. Use it with content you have the rig
 1. On the Fire TV home screen, search for **Downloader** (by AFTVnews) and install it.
 2. Open **Settings > My Fire TV > About**. Highlight the name of your device and press **OK seven times**, until it says you are a developer.
 3. Go back one step and open **Developer options > Install unknown apps**. Turn on **Downloader**.
-4. Open Downloader and enter this address:
+4. Open Downloader and enter this code:
 
    ```
-   github.com/RSoniCz/onestream/releases/latest/download/onestream.apk
+   3791194
    ```
+
+   It opens the newest version on this page. You can also type the full address: `github.com/RSoniCz/onestream/releases/latest/download/onestream.apk`
 
 5. Choose **Install**, then **Open**.
 
@@ -34,11 +36,13 @@ On some models, **My Fire TV** is called **Device & Software**. On older ones, t
 1. Open the **Google Play Store** on the TV, search for **Downloader** (by AFTVnews) and install it.
 2. Open **Settings > System > About**. Highlight **Android TV OS build** and press **OK seven times**, until it says you are a developer.
 3. Open **Settings > Apps > Security & restrictions > Unknown sources**. Turn on **Downloader**.
-4. Open Downloader and enter this address:
+4. Open Downloader and enter this code:
 
    ```
-   github.com/RSoniCz/onestream/releases/latest/download/onestream.apk
+   3791194
    ```
+
+   It opens the newest version on this page. You can also type the full address: `github.com/RSoniCz/onestream/releases/latest/download/onestream.apk`
 
 5. Choose **Install**, then **Open**.
 
